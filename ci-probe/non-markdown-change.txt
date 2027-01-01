@@ -1,0 +1,1 @@
+This harmless non-markdown file ensures the CI: Tests E2E pull_request workflow is not skipped by its paths-ignore '**/*.md' filter.
